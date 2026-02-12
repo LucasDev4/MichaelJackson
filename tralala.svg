@@ -1,0 +1,8 @@
+<svg width="400" height="200" viewBox="0 0 400 200">
+  <path id="curve" d="M 50 150 Q 200 50 350 150" fill="transparent"/>
+  <text font-size="32" fill="white">
+    <textPath href="#curve">
+      TEXTO CURVO
+    </textPath>
+  </text>
+</svg>

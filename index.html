@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+
+    <title>Micheal Jackson - Landing Page</title>
+</head>
+
+<body>
+    <header>
+        <section class="hero-container">
+            <svg class="hero-title" viewBox="0 0 1200 400">
+                <path id="curve" d="M 100 300 Q 600 50 1100 300" fill="transparent" />
+
+                <text text-anchor="middle">
+                    <textPath href="#curve" startOffset="50%">
+                        King Of Pop
+                    </textPath>
+                </text>
+            </svg>
+
+            <img src="./imagens/Design sem nome (3).svg" alt="">
+            <h1>Michael <span class="gold">Jackson</span></h1>
+        </section>
+    </header>
+    <main>
+        <section class="Music" id="music">
+            <section class="container-Music">
+                <div class="card-music">
+                    <h2 style="color: goldenrod;">1º</h2>
+                    <img src="./imagens/thriller.jpg" alt="">
+                    <p style="padding-left: 60px;">Billie Jean</p>
+                </div>
+                <div class="card-music">
+                    <h2 style="color: #C0C0C0;">2º</h2>
+                    <img src="./imagens/Bad.png" alt="">
+                    <p>&emsp;&emsp;&emsp;&emsp;BAD</p>
+                </div>
+                <div class="card-music">
+                    <h2 style="color: #CD7F32;">3º</h2>
+                    <img src="./imagens/HeavenCanWait.webp" alt="">
+                    <p style="padding-left: 100px;">Heaven Can Wait</p>
+                </div>
+                <div class="visu">
+                    <img src="./imagens/eyes.svg" alt="">
+                    <h2>2,8BI</h2>
+                </div>
+                <div class="visu">
+                    <img src="./imagens/eyes.svg" alt="">
+                    <h2>243MI</h2>
+                </div>
+                <div class="visu">
+                    <img src="./imagens/eyes.svg" alt="">
+                    <h2>98MI</h2>
+                </div>
+                <button class="btnMusica" type="button">
+                    <img src="./imagens/play.png" class="img">
+                </button>
+                <audio class="musica" src="billie-jean.mp3"></audio>
+
+                <button class="btnMusica" type="button">
+                    <img src="./imagens/play.png" class="img">
+                </button>
+                <audio class="musica" src="Bad.mp3"></audio>
+
+                <button class="btnMusica" type="button">
+                    <img src="./imagens/play.png" class="img">
+                </button>
+                <audio class="musica" src="Heaven.mp3"></audio>
+
+            </section>
+        </section>
+        <section class="container-history" id="history">
+            <img src="./imagens/Michael.jpg" alt="">
+            <div class="outra-parte">
+                <h2>Mais que um Artista</h2>
+                <h3>Michael Jackson redefiniu a música,
+                    a dança e a cultura pop, influenciando
+                    gerações no mundo inteiro.</h3>
+                <img src="./imagens/outro.jpg" class="history-image" alt="">
+            </div>
+        </section>
+    </main>
+    <footer id="legacy">
+        <h2 class="signature">Michael Jackson</h2>
+        <p>1958 – 2009 • Forever</p>
+        <section class="contatcs">
+            <img src="./imagens/github.svg" alt="">
+            <img src="./imagens/insta.png" alt="">
+            <img src="./imagens/linkdin.svg" alt="">
+        </section>
+    </footer>
+    <script src="scrpit.js"></script>
+</body>
+
+</html>
